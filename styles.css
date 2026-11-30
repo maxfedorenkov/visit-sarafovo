@@ -30,21 +30,23 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  margin-block: 24px;
-  border-radius: 24px;
+  max-width: 680px;
+  margin-block: 16px;
+  border-radius: 18px;
   background: linear-gradient(110deg,#103c4a,#16596a);
   color: #fff;
   box-shadow: 0 8px 24px #103c4a20;
 }
-.weather-copy { position: relative; width: 55%; padding: 24px clamp(18px,4vw,48px); }
-.weather-panel h2 { margin: 0 0 5px; font-size: 1rem; color: #dbefed; }
+.weather-copy { position: relative; width: 55%; padding: 12px clamp(16px,3vw,26px); }
+.weather-panel h2 { margin: 0 0 2px; font-size: 1rem; color: #dbefed; }
 .weather-reading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 14px; }
-.weather-reading strong { font-size: clamp(2.4rem,5vw,4rem); letter-spacing: -.06em; line-height: 1.12; }
+.weather-reading strong { font-size: clamp(2rem,4vw,2.75rem); letter-spacing: -.06em; line-height: 1.12; }
 .weather-reading strong:empty { display: none; }
 #weather-condition { font-weight: 600; }
-#weather-detail { width: 100%; font-size: .875rem; margin-top: 4px; }
-.weather-source { display: inline-block; margin-top: 8px; font-size: .8125rem; color: #daeeed; text-decoration: underline; }
+#weather-detail { width: 100%; font-size: .875rem; margin-top: 2px; }
+.weather-source { display: inline-block; margin-top: 2px; font-size: .8125rem; color: #daeeed; text-decoration: underline; }
 .weather-scene { position: absolute; inset: 0 0 0 49%; overflow: hidden; background: linear-gradient(var(--sky),var(--horizon) 78%); mask-image: linear-gradient(90deg,transparent,#000 26%); }
+.weather-orb, .weather-cloud, .weather-particles, .weather-beacon { transform: scale(.8); transform-origin: left center; }
 .weather-scene i { position: absolute; display: block; }
 .weather-sea { inset: 72% 0 0; background: repeating-linear-gradient(175deg,transparent 0 12px,#ffffff24 13px,transparent 15px 22px),linear-gradient(var(--water),#216274); }
 .weather-pier { bottom: 13%; right: -4%; width: 47%; height: 9%; background: #274d57; clip-path: polygon(0 82%,100% 0,100% 100%,0 100%); }
@@ -67,7 +69,7 @@
 [data-scene="fog"] .weather-particles { visibility: visible; background: repeating-linear-gradient(transparent 0 4px,#ffffffb3 5px 7px); border-radius: 20px; }
 [data-scene="storm"] .weather-particles { visibility: visible; left: 52%; width: 22px; height: 32px; background: #ffda78; clip-path: polygon(42% 0,100% 0,62% 39%,91% 39%,12% 100%,36% 55%,8% 55%); }
 @media (max-width: 600px) {
-  .weather-copy { width: 66%; padding: 19px 16px; }
+  .weather-copy { width: 66%; padding: 10px 14px; }
   .weather-scene { left: 56%; }
   .weather-cloud,.weather-particles { left: 17%; }
   .weather-orb { left: 27%; }
