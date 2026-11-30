@@ -21,3 +21,22 @@
 .street-photo img { display: block; width: 100%; height: auto; border-radius: 24px; }
 .street-photo figcaption { margin-top: 8px; font-size: .8125rem; }
 .street-photo a { text-decoration: underline; }
+
+.weather-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-block: 20px;
+  padding: 16px 24px;
+  background: #e9f4f2;
+  border: 1px solid #cfe4e0;
+  border-radius: 16px;
+}
+.weather-panel h2 { font-size: 1.05rem; margin: 0; }
+.weather-source { font-size: .8125rem; text-decoration: underline; }
+.weather-reading { display: flex; gap: 16px; align-items: center; }
+.weather-reading strong { color: var(--blue); font-size: 2rem; line-height: 1; white-space: nowrap; }
+.weather-reading strong:empty { display: none; }
+.weather-reading small { display: block; color: #425f69; }

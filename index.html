@@ -7,6 +7,7 @@
   <meta name="description" content="Your easy-going guide to Sarafovo, Burgas: beaches, local discoveries, airport transport and day trips." />
   <title>Visit Sarafovo — Your Black Sea local guide</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="weather.js" defer></script>
   <script src="data.js" defer></script>
   <script src="script.js" defer></script>
 </head>
@@ -33,6 +34,15 @@
         <div class="hero-trust"><span class="avatars">☀</span><span>Made for curious travelers, not crowded itineraries.</span></div><p class="hero-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Панорама_на_плаж_на_Сарафово_(Бъргарска_област).jpg">Beach photograph by Христо Христов (iZoSa)</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · resized and cropped for display</p>
       </div>
       </section>
+
+    <aside class="weather-panel shell" aria-labelledby="weather-title" id="weather">
+      <div><h2 id="weather-title">Weather in Sarafovo</h2><a class="weather-source" href="https://open-meteo.com/">Open-Meteo</a></div>
+      <div class="weather-reading" role="status">
+        <strong id="weather-temp"></strong>
+        <span><span id="weather-condition">Loading current conditions…</span><small id="weather-detail"></small></span>
+      </div>
+      <noscript>Enable JavaScript to see current conditions.</noscript>
+    </aside>
 
     <section class="feature-strip shell" aria-label="Quick facts">
       <div><span class="feature-icon">✈</span><span><b>Easy arrival</b><small>Close to Burgas Airport</small></span></div>
