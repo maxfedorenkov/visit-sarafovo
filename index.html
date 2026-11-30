@@ -36,12 +36,21 @@
       </section>
 
     <aside class="weather-panel shell" aria-labelledby="weather-title" id="weather">
-      <div><h2 id="weather-title">Weather in Sarafovo</h2><a class="weather-source" href="https://open-meteo.com/">Open-Meteo</a></div>
-      <div class="weather-reading" role="status">
-        <strong id="weather-temp"></strong>
-        <span><span id="weather-condition">Loading current conditions…</span><small id="weather-detail"></small></span>
+      <div class="weather-scene" aria-hidden="true">
+        <i class="weather-orb"></i><i class="weather-cloud"></i>
+        <i class="weather-sea"></i><i class="weather-pier"></i><i class="weather-beacon"></i>
+        <i class="weather-particles"></i>
       </div>
-      <noscript>Enable JavaScript to see current conditions.</noscript>
+      <div class="weather-copy">
+        <h2 id="weather-title">Weather in Sarafovo</h2>
+        <div role="status" class="weather-reading">
+          <strong id="weather-temp"></strong>
+          <span id="weather-condition">Loading current conditions…</span>
+          <small id="weather-detail"></small>
+        </div>
+        <a class="weather-source" href="https://open-meteo.com/">Open-Meteo</a>
+        <noscript>Enable JavaScript to see current conditions.</noscript>
+      </div>
     </aside>
 
     <section class="feature-strip shell" aria-label="Quick facts">
